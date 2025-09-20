@@ -11,7 +11,7 @@ const addressSchema = new mongoose.Schema({
     },
     state : {
         type : String,
-        default : ""
+        default :   ""
     },
     pincode : {
         type : String
